@@ -1,0 +1,3572 @@
+[
+  {
+    "code": "DE",
+    "name": "Germany",
+    "flag": "🇩🇪",
+    "region": "Western Europe",
+    "hook": "Tuition-free public universities and Europe's strongest engineering job market.",
+    "tuition": "€0 tuition at public universities in most states — you only pay a semester contribution of €150–€400 (covers admin + a public transport pass). Exception: Baden-Württemberg charges non-EU students €1,500/semester; a few TUM programmes also charge fees.",
+    "living": "€900–€1,200/month. Visa requires a blocked account (Sperrkonto) of €11,904/year (2026 rate), released at €992/month.",
+    "visa": {
+      "type": "National (D) Visa → residence permit",
+      "steps": [
+        "Get admission + complete the mandatory APS academic verification (India-specific, ~₹18,000, apply 6+ months ahead)",
+        "Open a blocked account (Fintiba, Expatrio or Coracle) and deposit €11,904",
+        "Apply at the German Mission in India via VFS with admission letter, blocked account confirmation, health insurance",
+        "Collect visa (8–12 week processing) and register locally after arrival"
+      ],
+      "financialProof": "€11,904/year blocked account",
+      "timeline": "8–12 weeks",
+      "workRights": "140 full days or 280 half days/year",
+      "postStudy": "18-month job-seeker residence permit"
+    },
+    "scholarships": [
+      {
+        "name": "DAAD Scholarships",
+        "amount": "€850–€1,200/month + travel & insurance",
+        "notes": "Germany's flagship government scholarship, mostly for Master's/PhD and research stays."
+      },
+      {
+        "name": "Erasmus+ / Erasmus Mundus",
+        "amount": "Full tuition + monthly stipend",
+        "notes": "For joint Master's programmes across partner EU universities."
+      },
+      {
+        "name": "Heinrich Böll / Konrad Adenauer Foundation grants",
+        "amount": "€812–€992/month",
+        "notes": "Political-foundation scholarships open to strong academic + civic-engagement profiles."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Technical University of Munich (TUM)",
+        "city": "Munich",
+        "notes": "Germany's top technical university; engineering, CS, robotics.",
+        "url": "https://www.tum.de/en/",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Ludwig Maximilian University of Munich (LMU)",
+        "city": "Munich",
+        "notes": "Top-ranked in sciences, humanities and medicine; tuition-free.",
+        "url": "https://www.lmu.de/en/",
+        "tags": [
+          "SCI",
+          "MED",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Humboldt University of Berlin",
+        "city": "Berlin",
+        "notes": "Strong social sciences, law and humanities.",
+        "url": "https://www.hu-berlin.de/en",
+        "tags": [
+          "SOC",
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "RWTH Aachen University",
+        "city": "Aachen",
+        "notes": "Germany's top technical university for mechanical/electrical engineering.",
+        "url": "https://www.rwth-aachen.de/",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Technical University of Berlin",
+        "city": "Berlin",
+        "notes": "Strong engineering and computer science in the capital.",
+        "url": "https://www.tu.berlin/en/",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Heidelberg University",
+        "city": "Heidelberg",
+        "notes": "Germany's oldest university; strong research across disciplines.",
+        "url": "https://www.uni-heidelberg.de/en",
+        "tags": [
+          "SCI",
+          "MED",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Freiburg",
+        "city": "Freiburg",
+        "notes": "Strong life sciences and environmental studies.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "AGR"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Tübingen",
+        "city": "Tübingen",
+        "notes": "Strong humanities, natural sciences and medicine.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "MED",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Karlsruhe Institute of Technology (KIT)",
+        "city": "Karlsruhe",
+        "notes": "Leading engineering and technology research institute.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "TU Dresden",
+        "city": "Dresden",
+        "notes": "Strong engineering; one of Germany's Excellence Universities.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Bonn",
+        "city": "Bonn",
+        "notes": "Strong mathematics, economics and natural sciences.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "BUS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Hamburg",
+        "city": "Hamburg",
+        "notes": "Germany's largest research university in a major port city.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Göttingen",
+        "city": "Göttingen",
+        "notes": "Historic research university; strong sciences.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Free University of Berlin",
+        "city": "Berlin",
+        "notes": "Strong humanities and social sciences.",
+        "url": null,
+        "tags": [
+          "SOC",
+          "GEN"
+        ],
+        "tier": 2
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "DAAD — Study in Germany (official)",
+        "url": "https://www.study-in-germany.de/en/"
+      },
+      {
+        "label": "German Missions in India (visa)",
+        "url": "https://india.diplo.de/"
+      }
+    ],
+    "intakes": "Primary: October (Winter). Secondary: April (Summer) — fewer English-taught programmes.",
+    "language": "English-taught Master's widely available; German-taught tracks need B2/C1 German (TestDaF/DSH)."
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "flag": "🇫🇷",
+    "region": "Western Europe",
+    "hook": "Low public-university tuition, Grandes Écoles prestige, and a 2-year post-study stay.",
+    "tuition": "Public universities: ~€170–€380/year at the national ('Bienvenue en France') rate for many programmes; differentiated non-EU fees at some institutions run €2,770 (Bachelor's)–€3,941 (Master's)/year. Grandes Écoles & business schools: €8,000–€35,000+/year.",
+    "living": "€700–€1,200/month depending on city (Paris highest). Visa requires proof of €615/month.",
+    "visa": {
+      "type": "VLS-TS long-stay student visa (also serves as residence permit for year 1)",
+      "steps": [
+        "Register on Études en France / Campus France India and pay the EEF fee (~₹18,500)",
+        "Receive admission + attend a Campus France interview if required",
+        "Apply for the VLS-TS via France-Visas and VFS with proof of €615/month in funds",
+        "Validate the visa online via OFII within 3 months of arrival"
+      ],
+      "financialProof": "€615/month (≈€7,380/year) plus tuition",
+      "timeline": "2–4 weeks after Campus France step",
+      "workRights": "964 hours/year (~20 hrs/week)",
+      "postStudy": "APS post-study permit: 12 months (Bachelor's) to 24 months (Master's)"
+    },
+    "scholarships": [
+      {
+        "name": "Eiffel Excellence Scholarship",
+        "amount": "€1,181/month (Master's), €1,400/month (PhD)",
+        "notes": "Nominated by your French institution — flag interest during application."
+      },
+      {
+        "name": "Charpak Scholarship",
+        "amount": "Up to €700/month + partial tuition waiver + visa fee waiver",
+        "notes": "India-specific scholarship run by the French Embassy in India."
+      },
+      {
+        "name": "Erasmus Mundus Joint Masters",
+        "amount": "Full tuition + stipend",
+        "notes": "For joint-degree programmes spanning multiple EU countries."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Sorbonne University",
+        "city": "Paris",
+        "notes": "Sciences, medicine, humanities; consistently top-ranked in France.",
+        "url": "https://www.sorbonne-universite.fr/en",
+        "tags": [
+          "SCI",
+          "MED",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Sciences Po",
+        "city": "Paris",
+        "notes": "Leading public institution for political science and international affairs.",
+        "url": "https://www.sciencespo.fr/en/",
+        "tags": [
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Université Paris-Saclay",
+        "city": "Paris region",
+        "notes": "Strong physics, maths, engineering and life sciences.",
+        "url": "https://www.universite-paris-saclay.fr/en",
+        "tags": [
+          "SCI",
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Université PSL (Paris Sciences & Lettres)",
+        "city": "Paris",
+        "notes": "Elite research alliance including ENS and Université Paris-Dauphine.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "BUS",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Université Grenoble Alpes",
+        "city": "Grenoble",
+        "notes": "Strong engineering and physics research.",
+        "url": "https://www.univ-grenoble-alpes.fr/english/",
+        "tags": [
+          "ENG",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Université de Strasbourg",
+        "city": "Strasbourg",
+        "notes": "Broad programme range in an affordable student city.",
+        "url": "https://www.unistra.fr/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Aix-Marseille Université",
+        "city": "Marseille",
+        "notes": "France's largest university by enrolment; broad programme range.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Université de Lyon",
+        "city": "Lyon",
+        "notes": "Strong sciences and engineering consortium.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "ENG"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Université de Bordeaux",
+        "city": "Bordeaux",
+        "notes": "Strong life sciences and neuroscience research.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Université de Lille",
+        "city": "Lille",
+        "notes": "Large comprehensive university in northern France.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "INSA Lyon",
+        "city": "Lyon",
+        "notes": "Public engineering Grande École network.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "CentraleSupélec",
+        "city": "Paris-Saclay",
+        "notes": "Elite public engineering Grande École.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Campus France (official)",
+        "url": "https://www.campusfrance.org/en"
+      },
+      {
+        "label": "France-Visas",
+        "url": "https://france-visas.gouv.fr/en/"
+      }
+    ],
+    "intakes": "Primary: September. Limited January entry at some Grandes Écoles.",
+    "language": "Growing English-taught Master's catalogue; most Bachelor's and many Master's still require B2 French."
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "flag": "🇳🇱",
+    "region": "Western Europe",
+    "hook": "Europe's largest English-taught programme catalogue with strong post-study work rights.",
+    "tuition": "Non-EU tuition at research universities: roughly €8,000–€25,500/year depending on programme (technical/business programmes at the top end). Universities of applied sciences tend to be cheaper.",
+    "living": "€1,000–€1,300/month. Visa/residence permit requires proof of ~€16,050/year (2026 IND norm) unless covered by a scholarship.",
+    "visa": {
+      "type": "MVV entry visa + residence permit (usually arranged by the university)",
+      "steps": [
+        "Apply and get admission via Studielink or the university portal",
+        "University typically applies for your MVV/residence permit as a recognised sponsor",
+        "Provide proof of funds and pay the first tuition instalment",
+        "Take the mandatory TB test if required and register with the municipality on arrival"
+      ],
+      "financialProof": "~€16,050/year (2026 IND monthly norm)",
+      "timeline": "Varies by university (often 4–8 weeks)",
+      "workRights": "Part-time during term + full-time in summer under the standard work permit",
+      "postStudy": "Zoekjaar (search year): 12-month permit, usable within 3 years of graduating"
+    },
+    "scholarships": [
+      {
+        "name": "NL Scholarship (formerly Holland Scholarship)",
+        "amount": "€5,000 one-time, year 1",
+        "notes": "Nuffic-run, ~2,100 awards/year across 47 institutions; partial funding only."
+      },
+      {
+        "name": "Erasmus Mundus Joint Masters",
+        "amount": "Full tuition + stipend",
+        "notes": "Several Dutch universities are partners in joint EU Master's."
+      },
+      {
+        "name": "University-specific: Amsterdam Merit, TU Delft Excellence, Maastricht Holland High Potential",
+        "amount": "€6,000–full tuition + stipend",
+        "notes": "Competitive, merit-based; apply directly after admission."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Delft University of Technology (TU Delft)",
+        "city": "Delft",
+        "notes": "Europe's top-ranked technical university.",
+        "url": "https://www.tudelft.nl/en/",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Amsterdam (UvA)",
+        "city": "Amsterdam",
+        "notes": "Strong in business, social sciences and humanities.",
+        "url": "https://www.uva.nl/en",
+        "tags": [
+          "BUS",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Utrecht University",
+        "city": "Utrecht",
+        "notes": "Broad research university, strong in sciences and law.",
+        "url": "https://www.uu.nl/en",
+        "tags": [
+          "SCI",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Erasmus University Rotterdam",
+        "city": "Rotterdam",
+        "notes": "Top choice for management, economics and public health.",
+        "url": "https://www.eur.nl/en",
+        "tags": [
+          "BUS",
+          "MED"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Leiden University",
+        "city": "Leiden",
+        "notes": "Oldest Dutch university; strong humanities and law.",
+        "url": "https://www.universiteitleiden.nl/en",
+        "tags": [
+          "SOC",
+          "SCI"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Groningen",
+        "city": "Groningen",
+        "notes": "Broad, research-intensive university popular with internationals.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Wageningen University & Research",
+        "city": "Wageningen",
+        "notes": "World-leading in agriculture and life sciences.",
+        "url": null,
+        "tags": [
+          "AGR",
+          "SCI"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Maastricht University",
+        "city": "Maastricht",
+        "notes": "Problem-based learning; strong business and law.",
+        "url": null,
+        "tags": [
+          "BUS",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Vrije Universiteit Amsterdam (VU)",
+        "city": "Amsterdam",
+        "notes": "Strong sciences, business and social sciences.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "BUS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Radboud University Nijmegen",
+        "city": "Nijmegen",
+        "notes": "Strong medicine and social sciences.",
+        "url": null,
+        "tags": [
+          "MED",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Eindhoven University of Technology (TU/e)",
+        "city": "Eindhoven",
+        "notes": "Strong engineering and design; close ties to Philips and ASML.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Twente",
+        "city": "Enschede",
+        "notes": "Entrepreneurial technical university; strong engineering and CS.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in NL (official Nuffic portal)",
+        "url": "https://www.studyinnl.org/"
+      },
+      {
+        "label": "IND — Netherlands immigration",
+        "url": "https://ind.nl/en"
+      }
+    ],
+    "intakes": "Primary: September. Secondary: February at some universities of applied sciences.",
+    "language": "Very high share of English-taught Bachelor's and Master's — Dutch is rarely required."
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "flag": "🇧🇪",
+    "region": "Western Europe",
+    "hook": "Compact, multilingual, and central — an easy base to also see the rest of the EU.",
+    "tuition": "Public universities: ~€900–€4,200/year for non-EU students, depending on region (Flanders vs Wallonia) and programme.",
+    "living": "€850–€1,100/month.",
+    "visa": {
+      "type": "National (D) Visa / long-stay student visa",
+      "steps": [
+        "Secure admission from a recognised Belgian institution",
+        "Apply at the Belgian Embassy/Consulate in India with proof of funds and accommodation",
+        "Register with the local commune within 8 days of arrival for your residence permit"
+      ],
+      "financialProof": "~€930–€1,000/month (varies by region)",
+      "timeline": "4–8 weeks",
+      "workRights": "Part-time work permitted with a student residence permit (limits vary by region)",
+      "postStudy": "12-month post-study job-search permit"
+    },
+    "scholarships": [
+      {
+        "name": "VLIR-UOS Scholarships (Flanders)",
+        "amount": "Full tuition + stipend",
+        "notes": "For students from a defined list of developing countries in specific Master's programmes."
+      },
+      {
+        "name": "ARES Scholarships (Wallonia-Brussels)",
+        "amount": "Full tuition + stipend",
+        "notes": "Belgian French-speaking-community equivalent of VLIR-UOS."
+      },
+      {
+        "name": "Erasmus Mundus Joint Masters",
+        "amount": "Full tuition + stipend",
+        "notes": "KU Leuven, Ghent and UCLouvain all host joint EU Master's."
+      }
+    ],
+    "universities": [
+      {
+        "name": "KU Leuven",
+        "city": "Leuven",
+        "notes": "Belgium's top-ranked and largest research university.",
+        "url": "https://www.kuleuven.be/english/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Ghent University",
+        "city": "Ghent",
+        "notes": "Strong in engineering, life sciences and veterinary medicine.",
+        "url": "https://www.ugent.be/en",
+        "tags": [
+          "ENG",
+          "SCI",
+          "MED"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Université catholique de Louvain (UCLouvain)",
+        "city": "Louvain-la-Neuve",
+        "notes": "Leading French-speaking research university.",
+        "url": "https://uclouvain.be/en/",
+        "tags": [
+          "SOC",
+          "MED"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Université libre de Bruxelles (ULB)",
+        "city": "Brussels",
+        "notes": "Strong international/European studies given its EU-capital location.",
+        "url": "https://www.ulb.be/en",
+        "tags": [
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Vrije Universiteit Brussel (VUB)",
+        "city": "Brussels",
+        "notes": "Dutch-speaking counterpart to ULB; strong sciences and law.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Antwerp",
+        "city": "Antwerp",
+        "notes": "Strong business (major port city) and sciences.",
+        "url": null,
+        "tags": [
+          "BUS",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Liège",
+        "city": "Liège",
+        "notes": "French-speaking; strong sciences and engineering.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "ENG"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Hasselt University",
+        "city": "Hasselt",
+        "notes": "Smaller university; strong biomedical sciences and data science.",
+        "url": null,
+        "tags": [
+          "MED",
+          "CS"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Flanders (official)",
+        "url": "https://www.studyinflanders.be/"
+      },
+      {
+        "label": "Belgian Immigration Office",
+        "url": "https://dofi.ibz.be/en"
+      }
+    ],
+    "intakes": "Primary: September. Some Master's allow February entry.",
+    "language": "English-taught options concentrated in Master's; Bachelor's often in Dutch (Flanders) or French (Wallonia)."
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "flag": "🇱🇺",
+    "region": "Western Europe",
+    "hook": "A small, wealthy, highly international hub — home to just one public university.",
+    "tuition": "University of Luxembourg: ~€400/semester (€800/year) for Bachelor's and Master's — one of the lowest fees in Western Europe.",
+    "living": "€1,200–€1,600/month — Luxembourg is expensive to live in despite low tuition.",
+    "visa": {
+      "type": "National (D) Visa → residence permit",
+      "steps": [
+        "Get admission from the University of Luxembourg",
+        "Apply at the Luxembourg Embassy (routed via a partner country's embassy for many applicants) or online portal",
+        "Apply for your residence permit within 3 months of arrival"
+      ],
+      "financialProof": "~€981/month (minimum social wage reference)",
+      "timeline": "4–8 weeks",
+      "workRights": "Part-time work allowed up to a capped number of hours/year",
+      "postStudy": "Job-search residence permit for graduates, typically up to 12 months"
+    },
+    "scholarships": [
+      {
+        "name": "University of Luxembourg Excellence Scholarships",
+        "amount": "Partial to full tuition + stipend for select programmes",
+        "notes": "Merit-based; check each Master's programme page."
+      },
+      {
+        "name": "Erasmus+ mobility grants",
+        "amount": "Monthly stipend for exchange periods",
+        "notes": "Useful if doing a semester exchange rather than a full degree."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Luxembourg",
+        "city": "Esch-sur-Alzette / Luxembourg City",
+        "notes": "Luxembourg's only public university — trilingual (English/French/German) programmes in finance, law, data science.",
+        "url": "https://www.uni.lu/en/",
+        "tags": [
+          "BUS",
+          "CS",
+          "SOC"
+        ],
+        "tier": 2
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "University of Luxembourg — International Admissions",
+        "url": "https://www.uni.lu/en/"
+      },
+      {
+        "label": "Luxembourg Immigration Directorate",
+        "url": "https://guichet.public.lu/en.html"
+      }
+    ],
+    "intakes": "Primary: September.",
+    "language": "Programmes commonly blend English, French and German — check the specific programme's language mix."
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "flag": "🇦🇹",
+    "region": "Western Europe",
+    "hook": "Affordable public tuition, strong engineering and music/arts programmes, central location.",
+    "tuition": "Non-EU students at public universities: ~€726.72/semester (~€1,453/year) tuition fee plus a small student union fee (~€22/semester). Some private universities cost significantly more.",
+    "living": "€900–€1,100/month.",
+    "visa": {
+      "type": "National (D) Visa → student residence permit (Aufenthaltsbewilligung – Studierender)",
+      "steps": [
+        "Get admission from an Austrian public university",
+        "Apply at the Austrian Embassy in India with proof of funds, health insurance, accommodation",
+        "Apply for the residence permit before your visa expires"
+      ],
+      "financialProof": "~€1,081/month (2026 reference rate)",
+      "timeline": "6–12 weeks",
+      "workRights": "Up to 20 hours/week with a work permit",
+      "postStudy": "12-month job-seeker residence permit for graduates"
+    },
+    "scholarships": [
+      {
+        "name": "OeAD Scholarships",
+        "amount": "Monthly stipend + tuition support",
+        "notes": "Austria's national scholarship agency; several programmes target students from Asia."
+      },
+      {
+        "name": "Ernst Mach Grant",
+        "amount": "Monthly stipend (~€1,150)",
+        "notes": "For Master's/PhD study and research stays at Austrian public universities."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Vienna",
+        "city": "Vienna",
+        "notes": "Austria's largest and oldest university; broad programme range.",
+        "url": "https://www.univie.ac.at/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "TU Wien (Vienna University of Technology)",
+        "city": "Vienna",
+        "notes": "Leading technical university for engineering and computer science.",
+        "url": "https://www.tuwien.at/en/",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Innsbruck",
+        "city": "Innsbruck",
+        "notes": "Strong sciences programmes in a lower cost-of-living Alpine city.",
+        "url": "https://www.uibk.ac.at/en/",
+        "tags": [
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "WU Vienna (Vienna Univ. of Economics and Business)",
+        "city": "Vienna",
+        "notes": "Austria's leading public business school.",
+        "url": null,
+        "tags": [
+          "BUS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Graz University of Technology",
+        "city": "Graz",
+        "notes": "Engineering-focused, affordable student city.",
+        "url": "https://www.tugraz.at/en/home",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Graz",
+        "city": "Graz",
+        "notes": "Austria's second-oldest university; broad programme range.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Salzburg",
+        "city": "Salzburg",
+        "notes": "Strong humanities, law and natural sciences.",
+        "url": null,
+        "tags": [
+          "SOC",
+          "SCI"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Johannes Kepler University Linz",
+        "city": "Linz",
+        "notes": "Strong engineering, business and law.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "BUS"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Austria (OeAD)",
+        "url": "https://studyinaustria.at/"
+      },
+      {
+        "label": "Austrian Embassy New Delhi",
+        "url": "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi"
+      }
+    ],
+    "intakes": "Primary: October. Secondary: March.",
+    "language": "Most Bachelor's are German-taught (B2/C1 required); English-taught Master's are increasingly common."
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "flag": "🇨🇭",
+    "region": "Western Europe",
+    "hook": "World-No.1-ranked technical universities (ETH Zurich, EPFL) at remarkably low public tuition.",
+    "tuition": "Public universities charge roughly CHF 500–CHF 2,500/year (ETH Zurich and EPFL are around CHF 730–1,300/year) — genuinely low tuition even for internationals, though living costs are Europe's highest.",
+    "living": "CHF 1,800–2,500/month (~₹1.7–2.4 lakh) — Switzerland's living costs are among the highest in the world.",
+    "visa": {
+      "type": "National (D) Visa / cantonal residence permit",
+      "steps": [
+        "Get admission from a Swiss public university",
+        "Apply at the Swiss Embassy in India with proof of funds and accommodation",
+        "Register with the cantonal migration office within 14 days of arrival"
+      ],
+      "financialProof": "~CHF 21,000/year (varies slightly by canton)",
+      "timeline": "8–12 weeks",
+      "workRights": "Up to 15 hours/week after the first 6 months of study",
+      "postStudy": "6-month job-search permit after graduation"
+    },
+    "scholarships": [
+      {
+        "name": "Swiss Government Excellence Scholarships",
+        "amount": "Monthly stipend (~CHF 1,920) + tuition waiver",
+        "notes": "For research-based Master's/PhD candidates; highly competitive."
+      },
+      {
+        "name": "ETH Zurich / EPFL Excellence Scholarships",
+        "amount": "Tuition waiver + living stipend",
+        "notes": "Merit-based, for incoming Master's students with outstanding academic records."
+      }
+    ],
+    "universities": [
+      {
+        "name": "ETH Zurich",
+        "city": "Zurich",
+        "notes": "Consistently ranked among the world's top technical universities.",
+        "url": "https://ethz.ch/en.html",
+        "tags": [
+          "ENG",
+          "CS",
+          "SCI"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "EPFL",
+        "city": "Lausanne",
+        "notes": "Leading engineering and computer science research university.",
+        "url": "https://www.epfl.ch/en/",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Zurich",
+        "city": "Zurich",
+        "notes": "Switzerland's largest university; strong in sciences, medicine, law.",
+        "url": "https://www.uzh.ch/en.html",
+        "tags": [
+          "MED",
+          "SOC",
+          "SCI"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Geneva",
+        "city": "Geneva",
+        "notes": "Strong international relations given proximity to UN institutions.",
+        "url": "https://www.unige.ch/en/university/",
+        "tags": [
+          "SOC",
+          "SCI"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Basel",
+        "city": "Basel",
+        "notes": "Switzerland's oldest university; strong life sciences and pharma.",
+        "url": null,
+        "tags": [
+          "MED",
+          "SCI"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Bern",
+        "city": "Bern",
+        "notes": "Broad research university; strong medicine and space science.",
+        "url": null,
+        "tags": [
+          "MED",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Lausanne",
+        "city": "Lausanne",
+        "notes": "Strong life sciences and social sciences.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of St. Gallen (HSG)",
+        "city": "St. Gallen",
+        "notes": "Top-ranked public business school.",
+        "url": null,
+        "tags": [
+          "BUS"
+        ],
+        "tier": 1
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Studyin.Switzerland (official)",
+        "url": "https://studyin.swiss/"
+      },
+      {
+        "label": "Swiss Embassy New Delhi",
+        "url": "https://www.eda.admin.ch/newdelhi"
+      }
+    ],
+    "intakes": "Primary: September. Secondary: February at some universities.",
+    "language": "English-taught Master's common at ETH Zurich/EPFL; Bachelor's mostly in German, French or Italian depending on canton."
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "flag": "🇮🇪",
+    "region": "Western Europe",
+    "hook": "English-speaking, non-Schengen, with a generous 2-year post-study stay-back visa.",
+    "tuition": "Non-EU tuition: roughly €9,850–€25,000/year for Bachelor's/Master's depending on university and course (medicine and business programmes are at the top end).",
+    "living": "€900–€1,400/month (Dublin is significantly more expensive than other cities).",
+    "visa": {
+      "type": "Irish Study Visa (D-Study) — not part of Schengen",
+      "steps": [
+        "Get admission from an Irish institution on the Interim List of Eligible Programmes",
+        "Apply online via AVATS/VFS with proof of funds and health insurance",
+        "Register for your Irish Residence Permit (IRP) with immigration after arrival"
+      ],
+      "financialProof": "€10,000+ in your account (or proof of ability to fund the full course + living costs)",
+      "timeline": "4–8 weeks",
+      "workRights": "20 hrs/week in term, 40 hrs/week during holidays",
+      "postStudy": "2-year Third Level Graduate Programme stay-back visa (1 year for Bachelor's)"
+    },
+    "scholarships": [
+      {
+        "name": "Government of Ireland International Education Scholarships",
+        "amount": "€10,000 + tuition waiver",
+        "notes": "Highly competitive, limited seats across all nationalities."
+      },
+      {
+        "name": "University-specific merit scholarships (Trinity, UCD, UCC)",
+        "amount": "€2,000–€5,000 typically",
+        "notes": "Check each university's international scholarships page after admission."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Trinity College Dublin",
+        "city": "Dublin",
+        "notes": "Ireland's oldest and most internationally ranked university.",
+        "url": "https://www.tcd.ie/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University College Dublin (UCD)",
+        "city": "Dublin",
+        "notes": "Ireland's largest university; strong business and engineering programmes.",
+        "url": "https://www.ucd.ie/",
+        "tags": [
+          "BUS",
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University College Cork (UCC)",
+        "city": "Cork",
+        "notes": "Strong in sciences and pharmacy; lower cost of living than Dublin.",
+        "url": "https://www.ucc.ie/en/",
+        "tags": [
+          "SCI",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Galway",
+        "city": "Galway",
+        "notes": "Well regarded for medicine, marine science and the arts.",
+        "url": "https://www.universityofgalway.ie/",
+        "tags": [
+          "MED",
+          "ART"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Dublin City University (DCU)",
+        "city": "Dublin",
+        "notes": "Strong business, engineering and journalism programmes.",
+        "url": null,
+        "tags": [
+          "BUS",
+          "ENG"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Limerick",
+        "city": "Limerick",
+        "notes": "Strong engineering and business with co-op work placements.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "BUS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Maynooth University",
+        "city": "Maynooth",
+        "notes": "Smaller university; strong computer science and arts.",
+        "url": null,
+        "tags": [
+          "CS",
+          "ART"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Education in Ireland (official)",
+        "url": "https://www.educationinireland.com/"
+      },
+      {
+        "label": "Irish Naturalisation & Immigration Service",
+        "url": "https://www.irishimmigration.ie/"
+      }
+    ],
+    "intakes": "Primary: September. Secondary: January at a limited number of programmes.",
+    "language": "All instruction in English — no additional language requirement beyond IELTS/TOEFL."
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "flag": "🇮🇹",
+    "region": "Southern Europe",
+    "hook": "Centuries-old universities, income-linked fees, and some of Europe's lowest tuition.",
+    "tuition": "Public universities: roughly €500–€4,000/year; many universities calculate fees on a sliding scale (ISEE-U) linked to family income, which can push fees close to zero for lower-income applicants.",
+    "living": "€700–€1,000/month outside Milan; Milan runs higher.",
+    "visa": {
+      "type": "National (D) Visa / Type D Study Visa → Permesso di Soggiorno",
+      "steps": [
+        "Pre-enrol via the Universitaly portal and get admission",
+        "Apply at the Italian Embassy/Consulate in India (via VFS) with proof of funds and accommodation",
+        "Apply for your Permesso di Soggiorno at the local Questura within 8 days of arrival"
+      ],
+      "financialProof": "~€467–€900/month depending on consulate",
+      "timeline": "4–8 weeks",
+      "workRights": "Up to 20 hrs/week (1,040 hrs/year)",
+      "postStudy": "12-month job-seeking permit ('attesa occupazione') after graduation"
+    },
+    "scholarships": [
+      {
+        "name": "DSU / Regional Right-to-Study Scholarships",
+        "amount": "Tuition waiver + stipend + free/subsidised housing",
+        "notes": "Income- and merit-based; apply through the regional DSU body once enrolled."
+      },
+      {
+        "name": "Invest Your Talent in Italy",
+        "amount": "Tuition + accommodation support (varies)",
+        "notes": "For select Master's programmes in engineering, design, and made-in-Italy sectors."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Politecnico di Milano",
+        "city": "Milan",
+        "notes": "Italy's top-ranked technical university — engineering, architecture, design.",
+        "url": "https://www.polimi.it/en/",
+        "tags": [
+          "ENG",
+          "ART"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Sapienza University of Rome",
+        "city": "Rome",
+        "notes": "One of Europe's largest universities; broad programme range.",
+        "url": "https://www.uniroma1.it/en",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Bologna",
+        "city": "Bologna",
+        "notes": "The world's oldest university in continuous operation; strong across disciplines.",
+        "url": "https://www.unibo.it/en",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Padua",
+        "city": "Padua",
+        "notes": "English-taught programmes without mandatory IELTS for several courses.",
+        "url": "https://www.unipd.it/en/",
+        "tags": [
+          "SCI",
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Politecnico di Torino",
+        "city": "Turin",
+        "notes": "Strong engineering and automotive-industry links.",
+        "url": "https://www.polito.it/en",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Milan (Statale)",
+        "city": "Milan",
+        "notes": "Strong sciences, law and medicine.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "MED",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Naples Federico II",
+        "city": "Naples",
+        "notes": "One of the world's oldest universities; broad programmes.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Pisa",
+        "city": "Pisa",
+        "notes": "Strong engineering, physics and computer science.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Florence",
+        "city": "Florence",
+        "notes": "Strong architecture, arts and humanities.",
+        "url": null,
+        "tags": [
+          "ART",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Turin",
+        "city": "Turin",
+        "notes": "Broad research university; strong economics.",
+        "url": null,
+        "tags": [
+          "BUS",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Pavia",
+        "city": "Pavia",
+        "notes": "Historic university; strong medicine and law.",
+        "url": null,
+        "tags": [
+          "MED",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Trento",
+        "city": "Trento",
+        "notes": "Small, research-intensive; strong sociology and engineering.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "SOC"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Genoa",
+        "city": "Genoa",
+        "notes": "Strong engineering and maritime studies.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Ca' Foscari University of Venice",
+        "city": "Venice",
+        "notes": "Strong economics, languages and Asian studies.",
+        "url": null,
+        "tags": [
+          "BUS",
+          "SOC"
+        ],
+        "tier": 2
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Universitaly (official pre-enrolment portal)",
+        "url": "https://www.universitaly.it/"
+      },
+      {
+        "label": "Italian Embassy New Delhi",
+        "url": "https://ambnewdelhi.esteri.it/en/"
+      }
+    ],
+    "intakes": "Primary: September/October.",
+    "language": "English-taught Master's widespread in Milan, Turin, Bologna; Bachelor's mostly Italian-taught outside a few English tracks."
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "flag": "🇪🇸",
+    "region": "Southern Europe",
+    "hook": "Vibrant student cities, credit-based fees, and a growing English-taught catalogue.",
+    "tuition": "Public universities charge per-credit; a typical Bachelor's/Master's year runs roughly €750–€2,500/year for non-EU students (private universities charge considerably more).",
+    "living": "€800–€1,200/month (Madrid/Barcelona higher).",
+    "visa": {
+      "type": "National Long-Stay Student Visa (Visado de Larga Estancia – Estudios)",
+      "steps": [
+        "Get admission from a Spanish university",
+        "Apply at the Spanish Embassy/Consulate in India with proof of funds, accommodation, and health insurance (€30,000+ coverage)",
+        "Apply for your foreigner ID card (TIE) within 30 days of arrival"
+      ],
+      "financialProof": "~€800/month (600% of Spain's IPREM index)",
+      "timeline": "2–4 weeks",
+      "workRights": "Up to 20 hrs/week alongside studies",
+      "postStudy": "12-month job-search residence permit for graduates"
+    },
+    "scholarships": [
+      {
+        "name": "MAEC-AECID Scholarships",
+        "amount": "Monthly stipend + tuition + travel + insurance",
+        "notes": "Spanish government scholarships for Master's/PhD from partner countries including India."
+      },
+      {
+        "name": "University-specific scholarships (IE, ESADE, Complutense)",
+        "amount": "Partial to full tuition",
+        "notes": "Especially available at business schools; check each admissions office."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Universidad Complutense de Madrid",
+        "city": "Madrid",
+        "notes": "Spain's largest public university; broad programme range.",
+        "url": "https://www.ucm.es/english",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Universitat de Barcelona",
+        "city": "Barcelona",
+        "notes": "Consistently Spain's top-ranked university.",
+        "url": "https://www.ub.edu/web/ub/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Universitat Politècnica de Catalunya (UPC)",
+        "city": "Barcelona",
+        "notes": "Leading engineering and architecture programmes.",
+        "url": "https://www.upc.edu/en",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Universidad Autónoma de Madrid",
+        "city": "Madrid",
+        "notes": "Strong research university with a good English-taught Master's offering.",
+        "url": "https://www.uam.es/uam/en/",
+        "tags": [
+          "SCI",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Universidad Autónoma de Barcelona (UAB)",
+        "city": "Barcelona",
+        "notes": "Strong sciences, communication and business.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "BUS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Universidad Politécnica de Madrid (UPM)",
+        "city": "Madrid",
+        "notes": "Spain's largest engineering university.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Universidad de Valencia",
+        "city": "Valencia",
+        "notes": "Broad, historic university with strong sciences.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Universidad de Sevilla",
+        "city": "Seville",
+        "notes": "One of Spain's largest universities; broad programme range.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Universidad de Granada",
+        "city": "Granada",
+        "notes": "Popular with international students; broad programmes, affordable city.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Universidad Carlos III de Madrid",
+        "city": "Madrid",
+        "notes": "Strong economics, law and engineering; younger but highly ranked.",
+        "url": null,
+        "tags": [
+          "BUS",
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Universidad del País Vasco (UPV/EHU)",
+        "city": "Bilbao",
+        "notes": "Broad public university in the Basque Country.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Universidad de Zaragoza",
+        "city": "Zaragoza",
+        "notes": "Broad programmes with strong engineering.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Spain — Ministry of Education portal",
+        "url": "https://www.educacionfpydeportes.gob.es/en/portada.html"
+      },
+      {
+        "label": "Spanish Embassy New Delhi",
+        "url": "https://www.exteriores.gob.es/embajadas/newdelhi"
+      }
+    ],
+    "intakes": "Primary: September. Secondary: January/February at some private and business schools.",
+    "language": "Many Master's in English at business schools; public-university Bachelor's mostly in Spanish."
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "flag": "🇵🇹",
+    "region": "Southern Europe",
+    "hook": "The most affordable mainstream Western European destination, with a fast-track tech visa for graduates.",
+    "tuition": "Public universities: roughly €3,000–€7,000/year for non-EU students — among the lowest in Western Europe.",
+    "living": "€700–€1,000/month (30% lower than Spain or Italy on average).",
+    "visa": {
+      "type": "National (D2/D4) Study Visa → residence permit",
+      "steps": [
+        "Get admission from a Portuguese university",
+        "Apply at the Portuguese Embassy/Consulate in India (via VFS) with proof of funds and accommodation",
+        "Apply for your residence permit through AIMA after arrival"
+      ],
+      "financialProof": "~€870/month (Portugal's minimum wage reference)",
+      "timeline": "4–8 weeks",
+      "workRights": "Part-time work permitted alongside a valid student visa",
+      "postStudy": "12-month job-seeker residence permit; a fast-track Tech Visa route exists for qualified IT/engineering hires"
+    },
+    "scholarships": [
+      {
+        "name": "Foundation for Science and Technology (FCT) grants",
+        "amount": "~€1,200/month",
+        "notes": "Primarily for PhD and research-based programmes."
+      },
+      {
+        "name": "Nova SBE / Católica Lisbon merit scholarships",
+        "amount": "50–100% tuition + living stipend in some cases",
+        "notes": "Business-school-specific; apply after admission."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Lisbon",
+        "city": "Lisbon",
+        "notes": "Portugal's largest and top-ranked university.",
+        "url": "https://www.ulisboa.pt/en",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Porto",
+        "city": "Porto",
+        "notes": "Strong in engineering, sciences and medicine.",
+        "url": "https://www.up.pt/portal/en/",
+        "tags": [
+          "ENG",
+          "SCI",
+          "MED"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Coimbra",
+        "city": "Coimbra",
+        "notes": "Portugal's oldest university, UNESCO World Heritage campus.",
+        "url": "https://www.uc.pt/en",
+        "tags": [
+          "SOC",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "NOVA University Lisbon",
+        "city": "Lisbon",
+        "notes": "Home to Nova SBE — a top-ranked public business school.",
+        "url": "https://www.unl.pt/en",
+        "tags": [
+          "BUS",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Aveiro",
+        "city": "Aveiro",
+        "notes": "Strong engineering, materials science and design.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "ART"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Minho",
+        "city": "Braga",
+        "notes": "Strong engineering and sciences; a growing tech hub.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Instituto Superior Técnico",
+        "city": "Lisbon",
+        "notes": "Portugal's leading engineering school, part of the University of Lisbon.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Direção-Geral do Ensino Superior (DGES)",
+        "url": "https://www.dges.gov.pt/en"
+      },
+      {
+        "label": "Portuguese Embassy New Delhi",
+        "url": "https://newdelhi.embaixadaportugal.mne.gov.pt/en/"
+      }
+    ],
+    "intakes": "Primary: September. Secondary: February.",
+    "language": "English-taught Master's common, especially in business and engineering; Bachelor's mostly Portuguese-taught."
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "flag": "🇬🇷",
+    "region": "Southern Europe",
+    "hook": "Low tuition and low living costs, with a growing number of English-taught Master's.",
+    "tuition": "Public universities: roughly €1,500/year for non-EU students at Bachelor's level; several English-taught Master's programmes charge €2,000–€6,000/year total.",
+    "living": "€600–€900/month — one of the lowest costs of living in Western/Southern Europe.",
+    "visa": {
+      "type": "National (D) Study Visa → residence permit",
+      "steps": [
+        "Get admission from a Greek public university",
+        "Apply at the Greek Embassy/Consulate in India with proof of funds and accommodation",
+        "Apply for your residence permit at the local Decentralized Administration after arrival"
+      ],
+      "financialProof": "~€600–€700/month reference amount",
+      "timeline": "6–10 weeks",
+      "workRights": "Limited part-time work is possible with authorisation",
+      "postStudy": "Job-seeker permits are available but less standardised than in Western Europe — confirm current rules with the embassy"
+    },
+    "scholarships": [
+      {
+        "name": "IKY (State Scholarships Foundation) Scholarships",
+        "amount": "Monthly stipend + tuition support",
+        "notes": "Greece's national scholarship body; check current bilateral quotas for India."
+      },
+      {
+        "name": "Erasmus Mundus Joint Masters",
+        "amount": "Full tuition + stipend",
+        "notes": "Several Greek universities participate as consortium partners."
+      }
+    ],
+    "universities": [
+      {
+        "name": "National and Kapodistrian University of Athens",
+        "city": "Athens",
+        "notes": "Greece's oldest and largest university.",
+        "url": "https://en.uoa.gr/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Aristotle University of Thessaloniki",
+        "city": "Thessaloniki",
+        "notes": "Greece's largest university by enrolment; broad programme range.",
+        "url": "https://www.auth.gr/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "National Technical University of Athens (NTUA)",
+        "city": "Athens",
+        "notes": "Greece's top engineering university.",
+        "url": "https://www.ntua.gr/en/",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Patras",
+        "city": "Patras",
+        "notes": "Strong engineering and medicine.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Crete",
+        "city": "Heraklion/Rethymno",
+        "notes": "Strong sciences and medicine.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Athens University of Economics and Business",
+        "city": "Athens",
+        "notes": "Greece's leading public business school.",
+        "url": null,
+        "tags": [
+          "BUS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Piraeus",
+        "city": "Piraeus",
+        "notes": "Strong economics, business and maritime studies.",
+        "url": null,
+        "tags": [
+          "BUS"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Greek Ministry of Education",
+        "url": "https://www.minedu.gov.gr/"
+      },
+      {
+        "label": "Greek Embassy New Delhi",
+        "url": "https://www.mfa.gr/india/en/"
+      }
+    ],
+    "intakes": "Primary: September/October.",
+    "language": "Bachelor's mostly Greek-taught; a growing number of English-taught Master's."
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "flag": "🇲🇹",
+    "region": "Southern Europe",
+    "hook": "A small English-speaking EU/Schengen island state built around a single major public university.",
+    "tuition": "University of Malta: roughly €5,000–€12,500/year for non-EU students, varying by course.",
+    "living": "€800–€1,100/month.",
+    "visa": {
+      "type": "National (D) Study Visa → residence permit",
+      "steps": [
+        "Get admission from the University of Malta or an approved institution",
+        "Apply at the Maltese Embassy/Consulate or the nearest accredited visa centre",
+        "Apply for your residence permit with Identity Malta after arrival"
+      ],
+      "financialProof": "~€700–€1,000/month reference amount",
+      "timeline": "6–10 weeks",
+      "workRights": "Part-time work generally permitted with authorisation",
+      "postStudy": "Job-search extensions are handled case-by-case — confirm with Identity Malta"
+    },
+    "scholarships": [
+      {
+        "name": "University of Malta International Scholarships",
+        "amount": "Partial tuition waivers, varies by programme",
+        "notes": "Check the university's international office for current cycles."
+      },
+      {
+        "name": "Erasmus+ mobility grants",
+        "amount": "Monthly stipend for exchange periods",
+        "notes": "Relevant for exchange semesters rather than full degrees."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Malta",
+        "city": "Msida",
+        "notes": "Malta's only public university, with strong programmes in maritime law, tourism and digital gaming.",
+        "url": "https://www.um.edu.mt/",
+        "tags": [
+          "SOC",
+          "CS",
+          "BUS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "MCAST (Malta College of Arts, Science and Technology)",
+        "city": "Paola",
+        "notes": "Malta's main applied-sciences and vocational public institution.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "ART"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "University of Malta — International Office",
+        "url": "https://www.um.edu.mt/study/international"
+      },
+      {
+        "label": "Identity Malta",
+        "url": "https://identitymalta.com/"
+      }
+    ],
+    "intakes": "Primary: September/October.",
+    "language": "Instruction is in English across nearly all programmes."
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus",
+    "flag": "🇨🇾",
+    "region": "Southern Europe",
+    "hook": "An EU island state with English-taught programmes and comparatively simple entry requirements.",
+    "tuition": "Public universities: roughly €4,000–€9,000/year for non-EU students.",
+    "living": "€700–€1,000/month.",
+    "visa": {
+      "type": "Temporary Residence/Student Permit (entry visa + permit)",
+      "steps": [
+        "Get admission from a recognised Cypriot public university",
+        "Apply at the Cypriot High Commission/Embassy with proof of funds and accommodation",
+        "Register with the Civil Registry and Migration Department after arrival"
+      ],
+      "financialProof": "~€7,000–€10,000/year reference amount",
+      "timeline": "6–10 weeks",
+      "workRights": "Limited part-time work possible with permission",
+      "postStudy": "Post-study options are more limited than in larger EU states — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "University of Cyprus scholarships",
+        "amount": "Partial tuition waivers for high-achieving applicants",
+        "notes": "Check current calls on the university's admissions page."
+      },
+      {
+        "name": "Erasmus+ mobility grants",
+        "amount": "Monthly stipend for exchange periods",
+        "notes": "For semester exchanges rather than full degrees."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Cyprus",
+        "city": "Nicosia",
+        "notes": "Cyprus's top-ranked public university.",
+        "url": "https://www.ucy.ac.cy/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Cyprus University of Technology",
+        "city": "Limassol",
+        "notes": "Strong in engineering, communications and health sciences.",
+        "url": "https://www.cut.ac.cy/?lang=en",
+        "tags": [
+          "ENG",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Open University of Cyprus",
+        "city": "Nicosia",
+        "notes": "Public distance-learning university.",
+        "url": null,
+        "tags": [
+          "SOC"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Cyprus Ministry of Education",
+        "url": "https://www.moec.gov.cy/en/"
+      },
+      {
+        "label": "Cyprus Civil Registry & Migration Department",
+        "url": "https://moi.gov.cy/en/"
+      }
+    ],
+    "intakes": "Primary: September. Secondary: February.",
+    "language": "Many programmes offered in English, especially at Cyprus University of Technology."
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "flag": "🇸🇪",
+    "region": "Nordic",
+    "hook": "World-class technical universities with one of Europe's most generous scholarship ecosystems.",
+    "tuition": "Non-EU tuition: SEK 80,000–SEK 295,000/year (~₹8–30 lakh) depending on university and programme; PhD study remains free/salaried.",
+    "living": "SEK 9,000–12,000/month (~₹90,000–1.2 lakh).",
+    "visa": {
+      "type": "Residence permit for studies (applied for online via the Swedish Migration Agency)",
+      "steps": [
+        "Get admission via universityadmissions.se",
+        "Pay the application fee and, once admitted, the tuition deposit",
+        "Apply online for your residence permit and show proof of funds (SEK ~10,584/month)"
+      ],
+      "financialProof": "~SEK 10,584/month",
+      "timeline": "6–12 weeks",
+      "workRights": "No fixed hour cap, but studies must remain the main activity",
+      "postStudy": "12-month post-study residence permit to look for work or start a business (non-extendable)"
+    },
+    "scholarships": [
+      {
+        "name": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+        "amount": "Full tuition + monthly stipend + travel & insurance",
+        "notes": "Highly competitive, India is an eligible country; requires 3,000+ hours of work experience."
+      },
+      {
+        "name": "KTH, Lund, Chalmers, Uppsala Master's Scholarships",
+        "amount": "Partial to full tuition waivers",
+        "notes": "University-specific; assessed automatically or via separate application after admission."
+      }
+    ],
+    "universities": [
+      {
+        "name": "KTH Royal Institute of Technology",
+        "city": "Stockholm",
+        "notes": "Sweden's largest technical university.",
+        "url": "https://www.kth.se/en",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Lund University",
+        "city": "Lund",
+        "notes": "Runs a global scholarship programme offering 50–100% tuition waivers for strong non-EU applicants.",
+        "url": "https://www.lunduniversity.lu.se/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Uppsala University",
+        "city": "Uppsala",
+        "notes": "Sweden's oldest university, strong across sciences and humanities.",
+        "url": "https://www.uu.se/en",
+        "tags": [
+          "SCI",
+          "SOC"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Chalmers University of Technology",
+        "city": "Gothenburg",
+        "notes": "Top engineering/technology university with strong industry links.",
+        "url": "https://www.chalmers.se/en/",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Stockholm University",
+        "city": "Stockholm",
+        "notes": "Strong social sciences, law and natural sciences.",
+        "url": null,
+        "tags": [
+          "SOC",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Gothenburg",
+        "city": "Gothenburg",
+        "notes": "Broad research university; top-ranked School of Business, Economics and Law.",
+        "url": null,
+        "tags": [
+          "BUS",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Linköping University",
+        "city": "Linköping",
+        "notes": "Innovative; strong engineering and IT.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Umeå University",
+        "city": "Umeå",
+        "notes": "Strong medicine and design.",
+        "url": null,
+        "tags": [
+          "MED",
+          "ART"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Karolinska Institute",
+        "city": "Stockholm",
+        "notes": "World-leading medical research university.",
+        "url": null,
+        "tags": [
+          "MED"
+        ],
+        "tier": 1
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Sweden (official)",
+        "url": "https://studyinsweden.se/"
+      },
+      {
+        "label": "Swedish Migration Agency",
+        "url": "https://www.migrationsverket.se/English"
+      }
+    ],
+    "intakes": "Primary: August/September. Secondary: January at some universities.",
+    "language": "Master's almost entirely in English; Bachelor's mostly Swedish-taught."
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "flag": "🇳🇴",
+    "region": "Nordic",
+    "hook": "Free tuition at public universities for every nationality — a rarity in Western Europe.",
+    "tuition": "€0 tuition at public universities for all students, including non-EU — you pay only a small semester fee (NOK 300–600, includes a student union card and often discounted transport).",
+    "living": "NOK 12,000–17,000/month (~₹1.1–1.6 lakh) — Norway's high living costs are the real budget factor, not tuition.",
+    "visa": {
+      "type": "National (D) Study Visa → residence permit",
+      "steps": [
+        "Get admission from a Norwegian public university",
+        "Apply at the Norwegian Embassy/VFS in India with proof of funds",
+        "Apply for your residence permit and register with the police after arrival"
+      ],
+      "financialProof": "~NOK 137,907/year (2026 UDI reference figure)",
+      "timeline": "8–12 weeks",
+      "workRights": "Up to 20 hrs/week during term",
+      "postStudy": "Job-seeker permit for up to 12 months after graduation"
+    },
+    "scholarships": [
+      {
+        "name": "Quota Scheme / bilateral scholarships",
+        "amount": "Varies",
+        "notes": "Some Norwegian institutions run partial funding for students from developing countries — check current status university by university, as many quota schemes have been scaled back."
+      },
+      {
+        "name": "University-specific fee waivers (UiO, NTNU, UiB)",
+        "amount": "Since tuition is already €0, these mainly help cover living costs",
+        "notes": "Limited in number; competitive."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Oslo",
+        "city": "Oslo",
+        "notes": "Norway's oldest and highest-ranked university.",
+        "url": "https://www.uio.no/english/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Norwegian University of Science and Technology (NTNU)",
+        "city": "Trondheim",
+        "notes": "Norway's leading technical university.",
+        "url": "https://www.ntnu.edu/",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Bergen",
+        "city": "Bergen",
+        "notes": "Strong in marine sciences and climate research.",
+        "url": "https://www.uib.no/en",
+        "tags": [
+          "SCI",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "UiT The Arctic University of Norway",
+        "city": "Tromsø",
+        "notes": "Unique Arctic and marine research focus.",
+        "url": null,
+        "tags": [
+          "SCI"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "University of Stavanger",
+        "city": "Stavanger",
+        "notes": "Strong energy and petroleum engineering.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "University of Agder",
+        "city": "Kristiansand/Grimstad",
+        "notes": "Growing technical and teacher-education university.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "SOC"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Norway (official)",
+        "url": "https://www.studyinnorway.no/"
+      },
+      {
+        "label": "Norwegian Directorate of Immigration (UDI)",
+        "url": "https://www.udi.no/en/"
+      }
+    ],
+    "intakes": "Primary: August. Secondary: January at a limited number of programmes.",
+    "language": "Growing number of English-taught Master's; Bachelor's mostly Norwegian-taught."
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "flag": "🇫🇮",
+    "region": "Nordic",
+    "hook": "A fully digital, high-acceptance-rate admissions system with a 2-year post-study permit.",
+    "tuition": "Non-EU tuition for English-taught degrees: roughly €8,000–€20,000/year (many universities offer merit-based tuition waivers, e.g. Aalto University's full waivers for top applicants).",
+    "living": "€700–€1,300/month.",
+    "visa": {
+      "type": "Residence permit for studies (applied for online via Enter Finland)",
+      "steps": [
+        "Get admission via Studyinfo.fi",
+        "Pay any tuition deposit required",
+        "Apply online through Enter Finland and submit biometrics at VFS",
+        "Register your right of residence after arrival"
+      ],
+      "financialProof": "~€560–€700/month (~€6,720/year)",
+      "timeline": "1–3 months (Finland is known for fast, largely digital processing)",
+      "workRights": "Up to 30 hrs/week during term",
+      "postStudy": "2-year residence permit to seek work or start a business after graduation"
+    },
+    "scholarships": [
+      {
+        "name": "Finland Government Scholarship Pool",
+        "amount": "€1,500/semester living allowance, tied to a tuition waiver",
+        "notes": "Available at Master's/PhD level for students already granted a partial tuition waiver by the university."
+      },
+      {
+        "name": "Aalto University / University of Helsinki tuition waivers",
+        "amount": "Partial to full tuition",
+        "notes": "Merit-based, assessed automatically as part of your application."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Helsinki",
+        "city": "Helsinki",
+        "notes": "Finland's oldest and top-ranked university.",
+        "url": "https://www.helsinki.fi/en",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Aalto University",
+        "city": "Espoo",
+        "notes": "Merges technology, business and design; strong industry ties.",
+        "url": "https://www.aalto.fi/en",
+        "tags": [
+          "BUS",
+          "ENG",
+          "ART"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Tampere University",
+        "city": "Tampere",
+        "notes": "Strong in engineering and health technology.",
+        "url": "https://www.tuni.fi/en",
+        "tags": [
+          "ENG",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Turku",
+        "city": "Turku",
+        "notes": "Broad research university; strong biosciences.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Oulu",
+        "city": "Oulu",
+        "notes": "Strong technology and wireless-communications research.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Jyväskylä",
+        "city": "Jyväskylä",
+        "notes": "Strong education, sport sciences and IT.",
+        "url": null,
+        "tags": [
+          "CS",
+          "SOC"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "LUT University",
+        "city": "Lappeenranta",
+        "notes": "Focused technical university; strong energy/engineering.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Åbo Akademi University",
+        "city": "Turku",
+        "notes": "Swedish-language public university in Finland.",
+        "url": null,
+        "tags": [
+          "SOC",
+          "SCI"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Finland (official)",
+        "url": "https://www.studyinfinland.fi/"
+      },
+      {
+        "label": "Finnish Immigration Service (Migri)",
+        "url": "https://migri.fi/en/front-page"
+      }
+    ],
+    "intakes": "Primary: September. Application rounds typically open the preceding December.",
+    "language": "Wide range of English-taught Bachelor's and Master's."
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "flag": "🇩🇰",
+    "region": "Nordic",
+    "hook": "Strong engineering and design programmes with one of the longest post-study stay-back periods in Europe.",
+    "tuition": "Non-EU tuition: DKK 45,000–120,000/year (~₹6–14 lakh) depending on programme.",
+    "living": "DKK 7,000–10,000/month (~₹80,000–1.15 lakh).",
+    "visa": {
+      "type": "Residence permit for studies (applied for via the Danish Immigration Service / New to Denmark portal)",
+      "steps": [
+        "Confirm your programme is on the state-approved list on the New to Denmark portal",
+        "Get admission and pay any tuition deposit required",
+        "Apply online for your residence permit and submit biometrics at VFS",
+        "Register with the Danish CPR system after arrival"
+      ],
+      "financialProof": "~DKK 147,414/year (2026 reference amount, roughly DKK 12,285/month)",
+      "timeline": "1–3 months",
+      "workRights": "Up to 20 hrs/week during term, full-time in June–August",
+      "postStudy": "3-year residence permit for job-seeking/work after graduation"
+    },
+    "scholarships": [
+      {
+        "name": "Danish Government Scholarships for non-EU students",
+        "amount": "Tuition waiver + monthly stipend",
+        "notes": "Distributed through individual universities — indicate interest during your application."
+      },
+      {
+        "name": "University-specific scholarships (DTU, Copenhagen, Aarhus)",
+        "amount": "Partial to full tuition",
+        "notes": "Check each university's international scholarships page."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Copenhagen",
+        "city": "Copenhagen",
+        "notes": "Denmark's largest and top-ranked university.",
+        "url": "https://www.ku.dk/en",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Technical University of Denmark (DTU)",
+        "city": "Kongens Lyngby",
+        "notes": "Denmark's leading technical/engineering university.",
+        "url": "https://www.dtu.dk/english",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Aarhus University",
+        "city": "Aarhus",
+        "notes": "Strong in business, sciences and health.",
+        "url": "https://international.au.dk/",
+        "tags": [
+          "BUS",
+          "SCI",
+          "MED"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Southern Denmark",
+        "city": "Odense",
+        "notes": "Broad programmes; strong engineering and health sciences.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Aalborg University",
+        "city": "Aalborg",
+        "notes": "Known for problem-based learning; strong engineering and CS.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Roskilde University",
+        "city": "Roskilde",
+        "notes": "Interdisciplinary, project-based learning model.",
+        "url": null,
+        "tags": [
+          "SOC"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Denmark (official)",
+        "url": "https://studyindenmark.dk/"
+      },
+      {
+        "label": "New to Denmark (immigration)",
+        "url": "https://www.nyidanmark.dk/en-GB"
+      }
+    ],
+    "intakes": "Primary: September. Secondary: February at a limited number of programmes.",
+    "language": "Many English-taught Bachelor's and Master's, especially in engineering and business."
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "flag": "🇵🇱",
+    "region": "Central & Eastern Europe",
+    "hook": "One of the best-value EU degrees — a Master's including living costs can come in under ₹20 lakh total.",
+    "tuition": "Non-EU tuition: roughly €2,000–€6,000/year at public universities for English-taught programmes (free/very low for Polish-taught programmes).",
+    "living": "PLN 2,000–3,500/month (~₹40,000–70,000).",
+    "visa": {
+      "type": "National (D) Visa → temporary residence permit",
+      "steps": [
+        "Get admission from a Polish public university",
+        "Apply at the Polish Embassy/VFS in India with proof of admission, funds and accommodation",
+        "Register for your Temporary Residence Permit (karta pobytu) within 45 days of arrival"
+      ],
+      "financialProof": "~PLN 776/month (national minimum reference, verify current figure)",
+      "timeline": "4–8 weeks",
+      "workRights": "Generally permitted alongside a valid student residence document",
+      "postStudy": "9-month residence permit to search for work after graduation"
+    },
+    "scholarships": [
+      {
+        "name": "NAWA Scholarships (Banach, Łukasiewicz, Ulam Programmes)",
+        "amount": "Tuition waiver + monthly stipend, varies by programme",
+        "notes": "Poland's national academic exchange agency; check current calls for India."
+      },
+      {
+        "name": "Visegrad Fund Scholarships",
+        "amount": "Monthly stipend for Master's/postdoc study or research stays",
+        "notes": "Primarily for the V4 region but has some non-V4 country slots."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Warsaw",
+        "city": "Warsaw",
+        "notes": "Poland's top-ranked and largest university.",
+        "url": "https://en.uw.edu.pl/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Jagiellonian University",
+        "city": "Krakow",
+        "notes": "Poland's oldest university (est. 1364); strong across disciplines.",
+        "url": "https://en.uj.edu.pl/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Warsaw University of Technology",
+        "city": "Warsaw",
+        "notes": "Poland's leading technical university.",
+        "url": "https://www.pw.edu.pl/engpw",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "AGH University of Krakow",
+        "city": "Krakow",
+        "notes": "Strong in engineering, mining and IT.",
+        "url": "https://www.agh.edu.pl/en",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Adam Mickiewicz University",
+        "city": "Poznań",
+        "notes": "One of Poland's largest universities; broad programme range.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Wrocław",
+        "city": "Wrocław",
+        "notes": "Historic, broad research university.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Gdańsk University of Technology",
+        "city": "Gdańsk",
+        "notes": "Strong engineering, especially maritime and shipbuilding.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Poznań University of Technology",
+        "city": "Poznań",
+        "notes": "Strong engineering and computer science.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Medical University of Warsaw",
+        "city": "Warsaw",
+        "notes": "Popular with international medicine students.",
+        "url": null,
+        "tags": [
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Łódź University of Technology",
+        "city": "Łódź",
+        "notes": "Strong engineering, textiles and materials science.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Poland (official government portal)",
+        "url": "https://study.gov.pl/"
+      },
+      {
+        "label": "Polish Embassy New Delhi",
+        "url": "https://www.gov.pl/web/india-en"
+      }
+    ],
+    "intakes": "Primary: October. Secondary: February/March.",
+    "language": "English-taught programmes widespread in business, engineering and medicine; Polish-taught tracks are tuition-free but require B2 Polish."
+  },
+  {
+    "code": "CZ",
+    "name": "Czech Republic",
+    "flag": "🇨🇿",
+    "region": "Central & Eastern Europe",
+    "hook": "Home to one of Europe's oldest universities, with free tuition for Czech-taught programmes.",
+    "tuition": "Czech-taught public programmes are tuition-free for all nationalities (including non-EU); English-taught programmes typically cost €1,000–€8,000/year (medicine runs higher).",
+    "living": "CZK 12,000–18,000/month (~₹45,000–68,000).",
+    "visa": {
+      "type": "National Long-Stay Visa for study purposes → long-term residence permit",
+      "steps": [
+        "Get admission from a Czech public university",
+        "Apply at the Czech Embassy in India with proof of funds and accommodation",
+        "Apply for your long-term residence permit before the visa expires"
+      ],
+      "financialProof": "~CZK 130,000/year reference amount (verify current figure)",
+      "timeline": "2–3 months (Czech visas can take longer than other EU states)",
+      "workRights": "Generally permitted alongside a valid study visa",
+      "postStudy": "Job-seeker extensions are available on a case-by-case basis — confirm with the embassy"
+    },
+    "scholarships": [
+      {
+        "name": "Czech Government Scholarships",
+        "amount": "Monthly stipend, tied to Czech-taught programmes",
+        "notes": "Requires a Czech-language preparatory year for most tracks."
+      },
+      {
+        "name": "Visegrad Fund Scholarships",
+        "amount": "Monthly stipend for Master's/postdoc study",
+        "notes": "Some non-V4 country slots are available, including for Indian applicants in certain cycles."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Charles University",
+        "city": "Prague",
+        "notes": "Central Europe's oldest university (founded 1348); broad programme range.",
+        "url": "https://cuni.cz/UKEN-1.html",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Czech Technical University in Prague",
+        "city": "Prague",
+        "notes": "Leading technical university with strong English-taught engineering programmes.",
+        "url": "https://www.cvut.cz/en",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Masaryk University",
+        "city": "Brno",
+        "notes": "Czech Republic's second-largest university; strong law, medicine, sciences.",
+        "url": "https://www.muni.cz/en",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Brno University of Technology",
+        "city": "Brno",
+        "notes": "Strong engineering and IT.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Palacký University Olomouc",
+        "city": "Olomouc",
+        "notes": "Historic university; strong sciences and medicine.",
+        "url": null,
+        "tags": [
+          "SCI",
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Economics, Prague (VŠE)",
+        "city": "Prague",
+        "notes": "Czech Republic's leading public business school.",
+        "url": null,
+        "tags": [
+          "BUS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Czech University of Life Sciences Prague",
+        "city": "Prague",
+        "notes": "Strong agriculture, forestry and environmental sciences.",
+        "url": null,
+        "tags": [
+          "AGR"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in the Czech Republic (official)",
+        "url": "https://www.studyin.cz/"
+      },
+      {
+        "label": "Czech Embassy New Delhi",
+        "url": "https://www.mzv.cz/newdelhi/en/"
+      }
+    ],
+    "intakes": "Primary: September/October.",
+    "language": "Czech-taught public programmes are tuition-free but require a Czech-language year; English-taught programmes are paid but need no Czech."
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "flag": "🇭🇺",
+    "region": "Central & Eastern Europe",
+    "hook": "Home to the Stipendium Hungaricum scholarship — one of the most accessible fully-funded routes for Indian students.",
+    "tuition": "Without a scholarship: €3,000–€7,000/year (medicine and dentistry considerably higher); Stipendium Hungaricum scholars pay no tuition.",
+    "living": "HUF 150,000–220,000/month (~₹40,000–58,000).",
+    "visa": {
+      "type": "National (D) Visa → residence permit",
+      "steps": [
+        "Get admission (directly, or via the Stipendium Hungaricum scholarship portal)",
+        "Apply at the Hungarian Embassy/VFS in India with proof of funds and accommodation",
+        "Apply for your residence permit within the validity of your entry visa"
+      ],
+      "financialProof": "~HUF 2,000–3,000/day reference amount for the visa; scholarship award letters can substitute",
+      "timeline": "4–8 weeks",
+      "workRights": "Part-time work generally permitted alongside study",
+      "postStudy": "Job-seeker extensions are handled case-by-case — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "Stipendium Hungaricum",
+        "amount": "Full tuition waiver + ~HUF 43,700–140,000/month stipend + accommodation + health insurance",
+        "notes": "Hungary's flagship scholarship; India is an eligible partner country. Apply through the Stipendium Hungaricum portal, not the university directly."
+      },
+      {
+        "name": "University-specific merit scholarships",
+        "amount": "Partial tuition reductions",
+        "notes": "Available at institutions like ELTE and Budapest University of Technology for strong non-scholarship applicants."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Eötvös Loránd University (ELTE)",
+        "city": "Budapest",
+        "notes": "Hungary's top-ranked university; strong sciences and humanities.",
+        "url": "https://www.elte.hu/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Semmelweis University",
+        "city": "Budapest",
+        "notes": "Leading medical/dental university, popular with international medicine applicants.",
+        "url": "https://semmelweis.hu/english/",
+        "tags": [
+          "MED"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "Budapest University of Technology and Economics (BME)",
+        "city": "Budapest",
+        "notes": "Hungary's leading technical university.",
+        "url": "https://www.bme.hu/?language=en",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 1
+      },
+      {
+        "name": "University of Szeged",
+        "city": "Szeged",
+        "notes": "Strong medicine and sciences; popular with international students.",
+        "url": null,
+        "tags": [
+          "MED",
+          "SCI"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Debrecen",
+        "city": "Debrecen",
+        "notes": "One of Hungary's oldest universities; strong medicine.",
+        "url": null,
+        "tags": [
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Corvinus University of Budapest",
+        "city": "Budapest",
+        "notes": "Hungary's leading public business/economics university.",
+        "url": null,
+        "tags": [
+          "BUS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Pécs",
+        "city": "Pécs",
+        "notes": "Broad programmes; strong medicine and humanities.",
+        "url": null,
+        "tags": [
+          "MED",
+          "SOC"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Stipendium Hungaricum (official)",
+        "url": "https://stipendiumhungaricum.hu/"
+      },
+      {
+        "label": "Study in Hungary (official)",
+        "url": "https://studyinhungary.hu/"
+      }
+    ],
+    "intakes": "Primary: September. Stipendium Hungaricum applications open the preceding November.",
+    "language": "Most Stipendium Hungaricum and international programmes are taught in English."
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "flag": "🇸🇰",
+    "region": "Central & Eastern Europe",
+    "hook": "One of the EU's most affordable study destinations, with Slovak-taught programmes free of tuition.",
+    "tuition": "Slovak-taught public programmes are tuition-free; English-taught programmes typically cost €2,000–€10,000/year (medicine highest).",
+    "living": "€500–€800/month — among the lowest living costs in the EU.",
+    "visa": {
+      "type": "National (D) Visa → temporary residence permit",
+      "steps": [
+        "Get admission from a Slovak public university",
+        "Apply at the Slovak Embassy in India with proof of funds and accommodation",
+        "Apply for your temporary residence permit with the Foreign Police after arrival"
+      ],
+      "financialProof": "~€350–€400/month reference amount",
+      "timeline": "6–10 weeks",
+      "workRights": "Part-time work generally permitted alongside a valid residence permit",
+      "postStudy": "Job-seeker extensions are handled case-by-case — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "Slovak Government Scholarships (National Scholarship Programme)",
+        "amount": "Monthly stipend for Master's/PhD study or research stays",
+        "notes": "Open to students from many countries including India in most cycles."
+      },
+      {
+        "name": "Visegrad Fund Scholarships",
+        "amount": "Monthly stipend",
+        "notes": "Some non-V4 country slots are periodically available."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Comenius University Bratislava",
+        "city": "Bratislava",
+        "notes": "Slovakia's oldest and largest university.",
+        "url": "https://uniba.sk/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Slovak University of Technology",
+        "city": "Bratislava",
+        "notes": "Slovakia's leading technical university.",
+        "url": "https://www.stuba.sk/english.html?page_id=1867",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Technical University of Košice",
+        "city": "Košice",
+        "notes": "Strong engineering and IT.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "University of Žilina",
+        "city": "Žilina",
+        "notes": "Strong transport and mechanical engineering.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Pavol Jozef Šafárik University in Košice",
+        "city": "Košice",
+        "notes": "Strong medicine and sciences.",
+        "url": null,
+        "tags": [
+          "MED",
+          "SCI"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Slovak National Scholarship Programme",
+        "url": "https://www.scholarships.sk/en/main/"
+      },
+      {
+        "label": "Slovak Embassy — visa info",
+        "url": "https://www.mzv.sk/en/web/newdelhi-en"
+      }
+    ],
+    "intakes": "Primary: September.",
+    "language": "Slovak-taught tracks are tuition-free but require Slovak; English-taught programmes are paid."
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "flag": "🇸🇮",
+    "region": "Central & Eastern Europe",
+    "hook": "A small, safe, affordable EU/Schengen country with strong ties to Central Europe.",
+    "tuition": "Non-EU tuition: roughly €2,000–€6,000/year at public universities.",
+    "living": "€600–€900/month.",
+    "visa": {
+      "type": "National (D) Visa → temporary residence permit",
+      "steps": [
+        "Get admission from a Slovenian public university",
+        "Apply at the Slovenian Embassy/nearest accredited mission with proof of funds",
+        "Apply for your temporary residence permit with the local administrative unit after arrival"
+      ],
+      "financialProof": "~€450–€600/month reference amount",
+      "timeline": "6–10 weeks",
+      "workRights": "Part-time work generally permitted alongside a valid residence permit",
+      "postStudy": "Job-seeker extensions are handled case-by-case — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "Slovene Human Resources Development and Scholarship Fund grants",
+        "amount": "Monthly stipend, varies by programme",
+        "notes": "Check current bilateral quotas for India."
+      },
+      {
+        "name": "Erasmus Mundus Joint Masters",
+        "amount": "Full tuition + stipend",
+        "notes": "University of Ljubljana participates in several consortia."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Ljubljana",
+        "city": "Ljubljana",
+        "notes": "Slovenia's oldest and largest university.",
+        "url": "https://www.uni-lj.si/eng/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Maribor",
+        "city": "Maribor",
+        "notes": "Slovenia's second-largest university; strong engineering.",
+        "url": "https://www.um.si/en/",
+        "tags": [
+          "ENG",
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "University of Primorska",
+        "city": "Koper",
+        "notes": "Smaller, coastal university with growing international programmes.",
+        "url": null,
+        "tags": [
+          "SOC"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Slovenian Ministry of Education",
+        "url": "https://www.gov.si/en/state-authorities/ministries/ministry-of-education/"
+      },
+      {
+        "label": "Slovenian Embassy — visa info",
+        "url": "https://www.gov.si/en/representations/"
+      }
+    ],
+    "intakes": "Primary: October.",
+    "language": "Limited but growing number of English-taught Master's; most Bachelor's are Slovenian-taught."
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "flag": "🇭🇷",
+    "region": "Central & Eastern Europe",
+    "hook": "Adriatic coastline living combined with an affordable EU/Schengen degree.",
+    "tuition": "Non-EU tuition: roughly €2,000–€5,000/year at public universities.",
+    "living": "€600–€900/month.",
+    "visa": {
+      "type": "Temporary residence for the purpose of study",
+      "steps": [
+        "Get admission from a Croatian public university",
+        "Apply at the Croatian Embassy/nearest accredited mission with proof of funds",
+        "Apply for temporary residence with the local police administration after arrival"
+      ],
+      "financialProof": "~€500–€650/month reference amount",
+      "timeline": "6–10 weeks",
+      "workRights": "Part-time work generally permitted alongside a valid residence permit",
+      "postStudy": "Job-seeker extensions are handled case-by-case — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "Croatian Government Scholarships",
+        "amount": "Monthly stipend, varies by programme",
+        "notes": "Limited slots; check current bilateral agreements for India."
+      },
+      {
+        "name": "Erasmus Mundus Joint Masters",
+        "amount": "Full tuition + stipend",
+        "notes": "University of Zagreb participates in several consortia."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Zagreb",
+        "city": "Zagreb",
+        "notes": "Croatia's oldest and largest university.",
+        "url": "https://www.unizg.hr/homepage/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "University of Split",
+        "city": "Split",
+        "notes": "Coastal university with strong maritime and tourism programmes.",
+        "url": "https://www.unist.hr/en",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "University of Rijeka",
+        "city": "Rijeka",
+        "notes": "Broad programmes in a major port city.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "University of Osijek",
+        "city": "Osijek",
+        "notes": "Smaller regional public university.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Juraj Dobrila University of Pula",
+        "city": "Pula",
+        "notes": "Small coastal public university.",
+        "url": null,
+        "tags": [
+          "SOC"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Croatian Ministry of Science and Education",
+        "url": "https://mzo.gov.hr/"
+      },
+      {
+        "label": "Croatian Embassy — visa info",
+        "url": "https://mvep.gov.hr/diplomatic-directory/"
+      }
+    ],
+    "intakes": "Primary: October.",
+    "language": "Most Bachelor's are Croatian-taught; a smaller set of English-taught Master's exists."
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "flag": "🇷🇴",
+    "region": "Central & Eastern Europe",
+    "hook": "A large, affordable EU option especially popular for medicine and engineering.",
+    "tuition": "Non-EU tuition: roughly €2,000–€7,000/year (medicine programmes run €5,000–€9,000/year).",
+    "living": "€400–€700/month — one of the lowest in the EU.",
+    "visa": {
+      "type": "Long-stay (D/SD) Study Visa → residence permit",
+      "steps": [
+        "Get admission and a Letter of Acceptance approved by the Romanian Ministry of Education",
+        "Apply at the Romanian Embassy in India with proof of funds and accommodation",
+        "Apply for your residence permit with the Immigration Inspectorate after arrival"
+      ],
+      "financialProof": "~€200–€300/month reference amount (varies)",
+      "timeline": "4–8 weeks (note: Letter of Acceptance approval can add time)",
+      "workRights": "Part-time work generally permitted alongside a valid residence permit",
+      "postStudy": "Job-seeker extensions are handled case-by-case — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "Romanian Government Scholarships",
+        "amount": "Monthly stipend, varies by programme",
+        "notes": "Check current bilateral agreements/quotas for India."
+      },
+      {
+        "name": "University-specific tuition reductions",
+        "amount": "Partial tuition reductions for high academic performers",
+        "notes": "Especially common at engineering and medicine faculties."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Bucharest",
+        "city": "Bucharest",
+        "notes": "Romania's top-ranked university, broad programme range.",
+        "url": "https://unibuc.ro/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Babeș-Bolyai University",
+        "city": "Cluj-Napoca",
+        "notes": "Romania's largest university; strong sciences and business.",
+        "url": "https://www.ubbcluj.ro/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Politehnica Bucharest",
+        "city": "Bucharest",
+        "notes": "Romania's leading technical university.",
+        "url": "https://upb.ro/en/",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Alexandru Ioan Cuza University",
+        "city": "Iași",
+        "notes": "One of Romania's oldest universities; broad programmes.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Carol Davila University of Medicine and Pharmacy",
+        "city": "Bucharest",
+        "notes": "Popular with international medicine students.",
+        "url": null,
+        "tags": [
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "West University of Timișoara",
+        "city": "Timișoara",
+        "notes": "Broad programmes in western Romania.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Technical University of Cluj-Napoca",
+        "city": "Cluj-Napoca",
+        "notes": "Strong engineering and computer science.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Romanian Ministry of Education",
+        "url": "https://www.edu.ro/"
+      },
+      {
+        "label": "Romanian Embassy — visa info",
+        "url": "https://newdelhi.mae.ro/en"
+      }
+    ],
+    "intakes": "Primary: October.",
+    "language": "English-taught tracks common in medicine and engineering; other Bachelor's mostly Romanian-taught."
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "flag": "🇧🇬",
+    "region": "Central & Eastern Europe",
+    "hook": "The EU's most budget-friendly study destination, popular for medicine and dentistry.",
+    "tuition": "Non-EU tuition: roughly €2,000–€8,000/year (medicine and dentistry are at the higher end).",
+    "living": "€350–€600/month — among the lowest costs of living in the EU.",
+    "visa": {
+      "type": "Long-term (D) Visa → residence permit",
+      "steps": [
+        "Get admission from a Bulgarian public university",
+        "Apply at the Bulgarian Embassy in India with proof of funds and accommodation",
+        "Apply for your residence permit at the Migration Directorate after arrival"
+      ],
+      "financialProof": "~€300–€400/month reference amount (varies)",
+      "timeline": "4–8 weeks",
+      "workRights": "Part-time work generally permitted alongside a valid residence permit",
+      "postStudy": "Job-seeker extensions are handled case-by-case — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "Bulgarian Government Scholarships",
+        "amount": "Monthly stipend, varies by programme",
+        "notes": "Check current bilateral agreements for India."
+      },
+      {
+        "name": "University-specific tuition reductions",
+        "amount": "Partial tuition reductions for strong applicants",
+        "notes": "Especially common at medical universities."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Sofia University \"St. Kliment Ohridski\"",
+        "city": "Sofia",
+        "notes": "Bulgaria's oldest and top-ranked university.",
+        "url": "https://www.uni-sofia.bg/index.php/eng",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Medical University of Sofia",
+        "city": "Sofia",
+        "notes": "Leading medical university popular with international applicants.",
+        "url": "https://mu-sofia.bg/en/",
+        "tags": [
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Technical University of Sofia",
+        "city": "Sofia",
+        "notes": "Bulgaria's leading technical university.",
+        "url": null,
+        "tags": [
+          "ENG"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "University of National and World Economy (UNWE)",
+        "city": "Sofia",
+        "notes": "Bulgaria's leading public business school.",
+        "url": null,
+        "tags": [
+          "BUS"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Plovdiv University",
+        "city": "Plovdiv",
+        "notes": "Broad programmes in Bulgaria's second city.",
+        "url": null,
+        "tags": [
+          "GEN"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Bulgarian Ministry of Education and Science",
+        "url": "https://www.mon.bg/en/"
+      },
+      {
+        "label": "Bulgarian Embassy — visa info",
+        "url": "https://www.mfa.bg/en/embassies"
+      }
+    ],
+    "intakes": "Primary: October.",
+    "language": "English-taught tracks common in medicine; other programmes mostly Bulgarian-taught."
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "flag": "🇪🇪",
+    "region": "Baltic",
+    "hook": "Europe's most digitally advanced small state, with a fast-growing tech and startup scene.",
+    "tuition": "Non-EU tuition: roughly €2,500–€9,000/year depending on programme (many Master's are in English, especially in IT).",
+    "living": "€500–€800/month.",
+    "visa": {
+      "type": "Long-stay (D) Visa → temporary residence permit",
+      "steps": [
+        "Get admission from an Estonian public university",
+        "Apply at the Estonian Embassy/nearest accredited mission with proof of funds",
+        "Apply for your temporary residence permit through the Police and Border Guard Board after arrival"
+      ],
+      "financialProof": "~€290–€400/month reference amount (verify current figure)",
+      "timeline": "4–8 weeks",
+      "workRights": "Generally permitted alongside a valid residence permit",
+      "postStudy": "9-month job-seeker residence permit after graduation"
+    },
+    "scholarships": [
+      {
+        "name": "Study in Estonia Scholarships",
+        "amount": "Tuition waiver + monthly stipend for select Master's/PhD programmes",
+        "notes": "Managed centrally via the Study in Estonia portal; competitive."
+      },
+      {
+        "name": "University of Tartu / TalTech merit scholarships",
+        "amount": "Partial tuition reductions",
+        "notes": "University-specific; apply after admission."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Tartu",
+        "city": "Tartu",
+        "notes": "Estonia's oldest and top-ranked university.",
+        "url": "https://ut.ee/en",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Tallinn University of Technology (TalTech)",
+        "city": "Tallinn",
+        "notes": "Estonia's leading technical university; strong IT and engineering.",
+        "url": "https://taltech.ee/en",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Tallinn University",
+        "city": "Tallinn",
+        "notes": "Strong humanities, education and social sciences.",
+        "url": null,
+        "tags": [
+          "SOC"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Estonian University of Life Sciences",
+        "city": "Tartu",
+        "notes": "Strong agriculture, veterinary science and environment.",
+        "url": null,
+        "tags": [
+          "AGR"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Estonia (official)",
+        "url": "https://www.studyinestonia.ee/"
+      },
+      {
+        "label": "Estonian Police and Border Guard Board",
+        "url": "https://www.politsei.ee/en"
+      }
+    ],
+    "intakes": "Primary: September. Application rounds often open in January.",
+    "language": "Strong English-taught offering, especially in IT and business."
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "flag": "🇱🇻",
+    "region": "Baltic",
+    "hook": "An affordable Baltic EU option with a growing number of English-taught programmes.",
+    "tuition": "Non-EU tuition: roughly €2,000–€8,000/year depending on programme.",
+    "living": "€450–€700/month.",
+    "visa": {
+      "type": "Long-stay (D) Visa → temporary residence permit",
+      "steps": [
+        "Get admission from a Latvian public university",
+        "Apply at the Latvian Embassy/nearest accredited mission with proof of funds",
+        "Apply for your temporary residence permit through the Office of Citizenship and Migration Affairs after arrival"
+      ],
+      "financialProof": "~€280–€400/month reference amount (verify current figure)",
+      "timeline": "4–8 weeks",
+      "workRights": "Generally permitted alongside a valid residence permit",
+      "postStudy": "Job-seeker extensions are handled case-by-case — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "Study in Latvia Scholarships",
+        "amount": "Varies by programme and university",
+        "notes": "Managed via the Study in Latvia portal and individual universities."
+      },
+      {
+        "name": "University of Latvia / Riga Technical University merit scholarships",
+        "amount": "Partial tuition reductions",
+        "notes": "University-specific; apply after admission."
+      }
+    ],
+    "universities": [
+      {
+        "name": "University of Latvia",
+        "city": "Riga",
+        "notes": "Latvia's largest and top-ranked university.",
+        "url": "https://www.lu.lv/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Riga Technical University",
+        "city": "Riga",
+        "notes": "Latvia's leading technical university.",
+        "url": "https://www.rtu.lv/en",
+        "tags": [
+          "ENG"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Riga Stradiņš University",
+        "city": "Riga",
+        "notes": "Popular with international medicine students.",
+        "url": null,
+        "tags": [
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Latvia University of Life Sciences and Technologies",
+        "city": "Jelgava",
+        "notes": "Strong agriculture and engineering.",
+        "url": null,
+        "tags": [
+          "AGR",
+          "ENG"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Latvia (official)",
+        "url": "https://www.studyinlatvia.lv/"
+      },
+      {
+        "label": "Office of Citizenship and Migration Affairs",
+        "url": "https://www.pmlp.gov.lv/en"
+      }
+    ],
+    "intakes": "Primary: September.",
+    "language": "Growing number of English-taught programmes, especially at Riga Technical University."
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "flag": "🇱🇹",
+    "region": "Baltic",
+    "hook": "The largest Baltic state, with affordable tuition and a growing international student community.",
+    "tuition": "Non-EU tuition: roughly €2,000–€9,000/year depending on programme (medicine at the higher end).",
+    "living": "€450–€750/month.",
+    "visa": {
+      "type": "Long-stay (D) Visa → temporary residence permit",
+      "steps": [
+        "Get admission from a Lithuanian public university",
+        "Apply at the Lithuanian Embassy/nearest accredited mission with proof of funds",
+        "Apply for your temporary residence permit through the Migration Department after arrival"
+      ],
+      "financialProof": "~€300–€450/month reference amount (verify current figure)",
+      "timeline": "4–8 weeks",
+      "workRights": "Generally permitted alongside a valid residence permit",
+      "postStudy": "Job-seeker extensions are handled case-by-case — confirm current policy before committing"
+    },
+    "scholarships": [
+      {
+        "name": "Lithuanian State Scholarships",
+        "amount": "Monthly stipend, varies by programme",
+        "notes": "Check current bilateral agreements for India."
+      },
+      {
+        "name": "Vilnius University / Kaunas University of Technology merit scholarships",
+        "amount": "Partial tuition reductions",
+        "notes": "University-specific; apply after admission."
+      }
+    ],
+    "universities": [
+      {
+        "name": "Vilnius University",
+        "city": "Vilnius",
+        "notes": "Lithuania's oldest and largest university.",
+        "url": "https://www.vu.lt/en/",
+        "tags": [
+          "GEN"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Kaunas University of Technology",
+        "city": "Kaunas",
+        "notes": "Lithuania's leading technical university.",
+        "url": "https://en.ktu.edu/",
+        "tags": [
+          "ENG",
+          "CS"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Vilnius Gediminas Technical University",
+        "city": "Vilnius",
+        "notes": "Strong civil engineering and architecture.",
+        "url": null,
+        "tags": [
+          "ENG",
+          "ART"
+        ],
+        "tier": 3
+      },
+      {
+        "name": "Lithuanian University of Health Sciences",
+        "city": "Kaunas",
+        "notes": "Popular with international medicine and veterinary students.",
+        "url": null,
+        "tags": [
+          "MED"
+        ],
+        "tier": 2
+      },
+      {
+        "name": "Mykolas Romeris University",
+        "city": "Vilnius",
+        "notes": "Strong law and social sciences.",
+        "url": null,
+        "tags": [
+          "SOC"
+        ],
+        "tier": 3
+      }
+    ],
+    "officialLinks": [
+      {
+        "label": "Study in Lithuania (official)",
+        "url": "https://studyinlithuania.lt/"
+      },
+      {
+        "label": "Migration Department under the Ministry of the Interior",
+        "url": "https://www.migracija.lt/en"
+      }
+    ],
+    "intakes": "Primary: September.",
+    "language": "Growing number of English-taught programmes, especially in business, IT and medicine."
+  }
+]

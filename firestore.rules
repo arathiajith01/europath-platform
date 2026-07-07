@@ -1,0 +1,77 @@
+rules_version = '2';
+
+// ============================================================================
+// EuroPath Firestore Security Rules
+// ============================================================================
+// Data model:
+//   /countries/{countryCode}          -- public read, admin write
+//   /universities/{uniId}             -- public read, admin write
+//   /panScholarships/{id}             -- public read, admin write
+//   /config/checklist                 -- public read, admin write
+//   /users/{uid}                      -- owner + admin read, owner write (limited fields), admin write
+//   /users/{uid}/favorites/{uniId}    -- owner only
+//   /users/{uid}/applications/{appId} -- owner only
+//   /users/{uid}/documents/{docId}    -- owner only (metadata; actual files in Storage)
+//   /consultRequests/{id}             -- create: anyone signed in; read/update: admin only
+// ============================================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.admin == true;
+    }
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // ---------- Public reference data ----------
+    match /countries/{countryCode} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /universities/{uniId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /panScholarships/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /config/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // ---------- Users ----------
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      // Students can update their own profile fields but never grant themselves admin.
+      allow create: if isOwner(uid);
+      allow update: if (isOwner(uid) && request.resource.data.role == resource.data.role) || isAdmin();
+      allow delete: if isAdmin();
+
+      match /favorites/{uniId} {
+        allow read, write: if isOwner(uid) || isAdmin();
+      }
+      match /applications/{appId} {
+        allow read, write: if isOwner(uid) || isAdmin();
+      }
+      match /documents/{docId} {
+        allow read, write: if isOwner(uid) || isAdmin();
+      }
+    }
+
+    // ---------- Consultation requests (from the "Get Consulting" form) ----------
+    match /consultRequests/{id} {
+      allow create: if isSignedIn();
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}

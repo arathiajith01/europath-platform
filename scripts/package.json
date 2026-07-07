@@ -1,0 +1,13 @@
+{
+  "name": "europath-seed-scripts",
+  "private": true,
+  "version": "1.0.0",
+  "description": "One-off admin scripts for seeding and managing the EuroPath Firestore database.",
+  "scripts": {
+    "seed": "node seed.js",
+    "set-admin": "node setAdmin.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.1.0"
+  }
+}

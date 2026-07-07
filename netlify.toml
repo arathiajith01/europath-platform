@@ -1,0 +1,29 @@
+# Netlify config for deploying EuroPath as a static SPA.
+# This repo is a monorepo (client/ + functions/ + scripts/) so Netlify needs to be
+# told which subfolder to build from and where the build output lands.
+#
+# Note: this deploys the FRONTEND only. The backend (Cloud Functions, Firestore,
+# Auth) still needs to be deployed separately to Firebase — see README.md.
+# Netlify has no equivalent for Firebase's Cloud Functions/Firestore, so this
+# setup assumes you're using Firebase for the backend and Netlify only for
+# hosting the built React app.
+
+[build]
+  base = "client"
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Netlify needs your Firebase web config as environment variables (Site settings →
+# Environment variables in the Netlify dashboard), since client/.env is gitignored
+# and never gets committed:
+#   VITE_FIREBASE_API_KEY
+#   VITE_FIREBASE_AUTH_DOMAIN
+#   VITE_FIREBASE_PROJECT_ID
+#   VITE_FIREBASE_STORAGE_BUCKET
+#   VITE_FIREBASE_MESSAGING_SENDER_ID
+#   VITE_FIREBASE_APP_ID

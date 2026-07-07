@@ -1,0 +1,18 @@
+rules_version = '2';
+
+// Storage layout: /users/{uid}/documents/{fileName}
+// Each student can only read/write files inside their own folder. Admins can read everything
+// (e.g. to review a resume attached to a consultation request), but cannot write into a
+// student's folder.
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /users/{uid}/documents/{fileName} {
+      allow read: if request.auth != null && (request.auth.uid == uid || request.auth.token.admin == true);
+      allow write: if request.auth != null && request.auth.uid == uid
+                   && request.resource.size < 10 * 1024 * 1024 // 10MB max
+                   && request.resource.contentType.matches('application/pdf|application/msword|application/vnd.openxmlformats-officedocument.wordprocessingml.document');
+      allow delete: if request.auth != null && (request.auth.uid == uid || request.auth.token.admin == true);
+    }
+  }
+}

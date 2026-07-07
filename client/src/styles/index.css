@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-ink font-sans; }
+h1, h2, h3, h4 { @apply font-display tracking-tight; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+@layer components {
+  .input {
+    @apply w-full px-3.5 py-2.5 rounded-lg border-[1.5px] border-borderstrong bg-white text-[14.5px];
+  }
+  .input:focus {
+    @apply outline-none ring-4 ring-primary-light border-primary;
+  }
+}
